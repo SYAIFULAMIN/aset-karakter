@@ -1,0 +1,89 @@
+{
+ "versi": 1,
+ "karakter": {
+  "paramedik": {
+   "nama": "Paramedik",
+   "gaya": "realistis-2d",
+   "bawaan": "diam",
+   "pose": {
+    "bawa_tas_medis": {
+     "info.json": "ee939fc7e8f79246ecc23fb6c75be5f09d9e5c904184942fb9e37f0318e1435a",
+     "sheet.webp": "f7d6868511d6352ff3545bcb0c7e643bd80095a2106705f0e266af84de34a1ef",
+     "ukuran": 847206,
+     "frame": 42,
+     "loop": false
+    },
+    "bicara": {
+     "info.json": "e1858d5497d44725c93c6d84b96ef6f2ac357d2e6026ad26f963fef050122251",
+     "sheet.webp": "67ffe6b8fcef5f37c12375fb3cdaaf6d869082c071bcbc63e07f3c5527172436",
+     "ukuran": 448644,
+     "frame": 24,
+     "loop": true
+    },
+    "cek_digital": {
+     "info.json": "ce4713086df5d1e0071518c15a219b8567699bf2f1d026312abc9606a4e84a7c",
+     "sheet.webp": "c4848caa791ca69c40bc7b3ec1cbec7217a9f1970b99f4f66eb5a39e7b344251",
+     "ukuran": 982182,
+     "frame": 56,
+     "loop": false
+    },
+    "cek_tensi_manual": {
+     "info.json": "29a997baf11e391e1737625738964088fe41dac22b8664ed81c347ddb92a8069",
+     "sheet.webp": "bcfba2ce78c39b838f94e96bcbd315f05d1df473f9964eab0f81ae3d3e14c200",
+     "ukuran": 1086782,
+     "frame": 58,
+     "loop": false
+    },
+    "diam": {
+     "info.json": "999b91b2229dc14cfdecb427acad863d04d2ea93b8d95e370fb1804dc375bc9a",
+     "sheet.webp": "63a5dfd036b59bcde807786c42fc225a5f3efb7718657820f7a2a20bbb4c70e1",
+     "ukuran": 735884,
+     "frame": 36,
+     "loop": true
+    },
+    "jalan_kanan": {
+     "info.json": "31498bbcedb204a324015c4e0b0b696c1ca1b0c026af331763ff8ba2c97740fe",
+     "sheet.webp": "26d9a00001a3e7410d376cf9dd83a96cdc39f606cea81de380142ca819c9a648",
+     "ukuran": 358700,
+     "frame": 22,
+     "loop": true
+    },
+    "lambai_panggil": {
+     "info.json": "6257b8adf4d865a021895127f8ef58dbfae80235b743cf1dcb0bfd6846f62722",
+     "sheet.webp": "d17190527aa178762fb531c3d23b210e9fe42820e404087d7dce5759c8fd6fc4",
+     "ukuran": 1203842,
+     "frame": 61,
+     "loop": false
+    },
+    "periksa_tensi": {
+     "info.json": "dccd0b177272962ab57a6209f4aad8ee4df4c7715d4917cb303a8c686603f67f",
+     "sheet.webp": "90ded6c5742d42de49b8b266353d68cbe25af66127f9d01e96a82f7e8a1139ca",
+     "ukuran": 1166342,
+     "frame": 62,
+     "loop": false
+    },
+    "tunjuk": {
+     "info.json": "c982043042c84fbf56dfd1a5fa47849f47fa875d1d9f61edaeb16506b73181ea",
+     "sheet.webp": "d18e482d04f3e5c9a40798c64c67c3129f6fdb1277531f8d2b0c9fe9deba7293",
+     "ukuran": 852768,
+     "frame": 38,
+     "loop": false
+    }
+   }
+  },
+  "pengawas": {
+   "nama": "Pengawas",
+   "gaya": "semi-2d",
+   "bawaan": "tablet",
+   "pose": {
+    "tablet": {
+     "info.json": "82cb54e93afa2f9d50612ba1ea59fa3c47179b98600e56bc58511f8518c5ab1e",
+     "sheet.webp": "37e54fdb862fa6132c9e7f8e8e56f95a30e6c50498c867813091bbd5366d9631",
+     "ukuran": 443286,
+     "frame": 25,
+     "loop": true
+    }
+   }
+  }
+ }
+}
