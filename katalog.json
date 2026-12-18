@@ -74,13 +74,97 @@
   "pengawas": {
    "nama": "Pengawas",
    "gaya": "semi-2d",
-   "bawaan": "tablet",
+   "bawaan": "diam",
    "pose": {
+    "baca_peta": {
+     "info.json": "178067afcb22583e5c955363179db9da4dc75ae3f88400800b3494e86d1c3bee",
+     "sheet.webp": "f1159e9d3a824128041f61470f745ff03ff55b9235d3769cc4ff7da30188b1bc",
+     "ukuran": 1237528,
+     "frame": 60,
+     "loop": true
+    },
+    "diam": {
+     "info.json": "8d15a319f51dd4e06de9a404d2d5035ab4ff7f551236bc99dab36cc8da72530b",
+     "sheet.webp": "ff6cd2ce8841bde86fa8f1ff8609a929ec4f61b666cd3b56c260f12235a92a09",
+     "ukuran": 678756,
+     "frame": 36,
+     "loop": true
+    },
+    "geleng": {
+     "info.json": "beb85da311e2d1ef6282f39755f2b62525acefee2c3ad29fcaeddc0b45c1b761",
+     "sheet.webp": "5b81196454a1389f67df4a77bb5c6dd630fa09db99d48eae4d17ccca5da026cb",
+     "ukuran": 314244,
+     "frame": 19,
+     "loop": true
+    },
+    "ht": {
+     "info.json": "fe210c59f412c3163cf2d4049ee41c58fbcfa2838f1b45e9b5cc7f85707af95f",
+     "sheet.webp": "1172f9df2b56d555897e5a265c020d06fdb6dd8cc7370ad6e3ffc13a4f590e24",
+     "ukuran": 774284,
+     "frame": 39,
+     "loop": true
+    },
+    "jalan_kanan": {
+     "info.json": "d545e1fa81ae10fba6325aa3d9eab50bf1c0bb48fbf3d175a272d194287462f0",
+     "sheet.webp": "94b9afc68390601fe659ee50fae81786e5750a5bcca59c41722815e3f8cfac98",
+     "ukuran": 383476,
+     "frame": 24,
+     "loop": true
+    },
+    "jempol": {
+     "info.json": "6ea46fdb542ceabbb992c92894884408a14f0830ca6e69ad5e5c2788982fa940",
+     "sheet.webp": "2c0d80f3049d82cc22f55f2c21d9ddfa82e17c68bc76671b0907405fac52d47b",
+     "ukuran": 315904,
+     "frame": 18,
+     "loop": true
+    },
+    "kaget": {
+     "info.json": "ff6161ce615809f3935facc1f3f611fe3d33954de5045ab586ccce583d5a1f50",
+     "sheet.webp": "1d3d4e6e2b4cd45969869fb2197dcfdb4ad08235bd9442a7224265e7927289a7",
+     "ukuran": 513130,
+     "frame": 24,
+     "loop": false
+    },
+    "lambai": {
+     "info.json": "57d5e661a694d94c583806137679cbd2972e86139872c03ec0c38b1de98f4c75",
+     "sheet.webp": "35ff257729a98b33d3dc56e9e87a060872f48e97db487b4a6d735b0651f68d6e",
+     "ukuran": 726112,
+     "frame": 32,
+     "loop": true
+    },
+    "mencatat": {
+     "info.json": "fee0f7d805f3d736f4412a4d8f4101f620f4585b35be1fce8e04109c2fa2fb6b",
+     "sheet.webp": "0a1906d9a7ece5669384596d1c897329b3c7edf85e9aed1c4b2fd1a4e09a357f",
+     "ukuran": 1173054,
+     "frame": 65,
+     "loop": true
+    },
+    "pegang_helm": {
+     "info.json": "be6b5da84576c846afd736fc751f0b6f3e39ed65ba12a32a7cbfa17e70209655",
+     "sheet.webp": "9f76f8a7ae3031646cfcdb18eee1b3e2f3565210dee77c4a0744e8c1a8a62e2e",
+     "ukuran": 356350,
+     "frame": 18,
+     "loop": true
+    },
+    "semangat": {
+     "info.json": "0a767f703435ad2b69a8ddd4d535d83e461e7e3f79a3d6e2cdc49a8d6863fada",
+     "sheet.webp": "7b5abd53cf2a9b2115622a93a51b62979ce4a6c81757405b75b9be2d756b3dbf",
+     "ukuran": 489642,
+     "frame": 27,
+     "loop": true
+    },
     "tablet": {
      "info.json": "82cb54e93afa2f9d50612ba1ea59fa3c47179b98600e56bc58511f8518c5ab1e",
      "sheet.webp": "37e54fdb862fa6132c9e7f8e8e56f95a30e6c50498c867813091bbd5366d9631",
      "ukuran": 443286,
      "frame": 25,
+     "loop": true
+    },
+    "tunjuk": {
+     "info.json": "100c29aa6bbbf45208f519dceef3a420bf2d80af54060e5cbd7d2567f7439ed7",
+     "sheet.webp": "dbed67915b3b36fcd1b666c66b2f7566c3664c5d92d0750eec74e36ee8d596a9",
+     "ukuran": 536368,
+     "frame": 27,
      "loop": true
     }
    }
