@@ -7,67 +7,74 @@
    "bawaan": "diam",
    "pose": {
     "bawa_tas_medis": {
-     "info.json": "ee939fc7e8f79246ecc23fb6c75be5f09d9e5c904184942fb9e37f0318e1435a",
-     "sheet.webp": "f7d6868511d6352ff3545bcb0c7e643bd80095a2106705f0e266af84de34a1ef",
-     "ukuran": 847206,
-     "frame": 42,
-     "loop": false
-    },
-    "bicara": {
-     "info.json": "e1858d5497d44725c93c6d84b96ef6f2ac357d2e6026ad26f963fef050122251",
-     "sheet.webp": "67ffe6b8fcef5f37c12375fb3cdaaf6d869082c071bcbc63e07f3c5527172436",
-     "ukuran": 448644,
-     "frame": 24,
+     "info.json": "b77d83103e14bc02c4b3133e1bad441e9fd469ef384f0cd345a0534ad123c8f2",
+     "sheet.webp": "64ed48bb86942d2d89a5b8db031fcb06a621680a8efe14a589784752145308a8",
+     "ukuran": 214912,
+     "frame": 12,
      "loop": true
     },
-    "cek_digital": {
-     "info.json": "ce4713086df5d1e0071518c15a219b8567699bf2f1d026312abc9606a4e84a7c",
-     "sheet.webp": "c4848caa791ca69c40bc7b3ec1cbec7217a9f1970b99f4f66eb5a39e7b344251",
-     "ukuran": 982182,
-     "frame": 56,
-     "loop": false
-    },
-    "cek_tensi_manual": {
-     "info.json": "29a997baf11e391e1737625738964088fe41dac22b8664ed81c347ddb92a8069",
-     "sheet.webp": "bcfba2ce78c39b838f94e96bcbd315f05d1df473f9964eab0f81ae3d3e14c200",
-     "ukuran": 1086782,
-     "frame": 58,
-     "loop": false
+    "bicara": {
+     "info.json": "ecc0da80dccd4bf74d79a42673f7dadbb73ed26cdf645dc70f1496ab9a799d88",
+     "sheet.webp": "e1e3096b948a4de3ddeb56a76ee4fe2f7213b6d2f0667057ee81a88c03909e9a",
+     "ukuran": 992768,
+     "frame": 55,
+     "loop": true
     },
     "diam": {
-     "info.json": "999b91b2229dc14cfdecb427acad863d04d2ea93b8d95e370fb1804dc375bc9a",
-     "sheet.webp": "63a5dfd036b59bcde807786c42fc225a5f3efb7718657820f7a2a20bbb4c70e1",
-     "ukuran": 735884,
-     "frame": 36,
+     "info.json": "c376ddc598b16ca3ddc84c68f5f16568237704b6df1f27f87a6cc767ee0d9244",
+     "sheet.webp": "88d982f20fac6c2c0e8acfbc109bdd344cf0f53d713c734371049420b1666b31",
+     "ukuran": 931592,
+     "frame": 50,
      "loop": true
     },
     "jalan_kanan": {
-     "info.json": "31498bbcedb204a324015c4e0b0b696c1ca1b0c026af331763ff8ba2c97740fe",
-     "sheet.webp": "26d9a00001a3e7410d376cf9dd83a96cdc39f606cea81de380142ca819c9a648",
-     "ukuran": 358700,
-     "frame": 22,
+     "info.json": "977ff9aa645f43c639600b09245497897cbabfa7c1b8b3f9196a4c53a74f9b63",
+     "sheet.webp": "f9341b6833f5caf09c1472c06754d9272514155544f99b28be5526348b2743ea",
+     "ukuran": 215082,
+     "frame": 16,
      "loop": true
     },
-    "lambai_panggil": {
-     "info.json": "6257b8adf4d865a021895127f8ef58dbfae80235b743cf1dcb0bfd6846f62722",
-     "sheet.webp": "d17190527aa178762fb531c3d23b210e9fe42820e404087d7dce5759c8fd6fc4",
-     "ukuran": 1203842,
-     "frame": 61,
+    "jalan_kiri": {
+     "info.json": "bd315ee73cc106ff59acfc91509f7bbfaaaa2a862dd5eea7fb76c156454ccef7",
+     "sheet.webp": "2334db9518098cd7c9d71b44d6fb7ae5854240f980a65e3f6374b74c64213a40",
+     "ukuran": 239902,
+     "frame": 16,
+     "loop": true
+    },
+    "jempol": {
+     "info.json": "800ca1b7f60b234e594706a2d9d15746a093b636f101eb34485b21651bb2f0d4",
+     "sheet.webp": "c4da3b8dea2a9b916f6f5102a7430776104510a35c8afdad86393a2513ee4661",
+     "ukuran": 373062,
+     "frame": 24,
+     "loop": true
+    },
+    "kaget": {
+     "info.json": "ac65cc31fc21f1de6f5b87e22478b5ec4516933e28d28a47587ee8f452f94fdc",
+     "sheet.webp": "ad4b609e3005bc491b076a89184f6ad3311305162f4beed3ba7cdcb0e157c9d7",
+     "ukuran": 469196,
+     "frame": 27,
      "loop": false
+    },
+    "lambai_panggil": {
+     "info.json": "2e4446e60882ca9cd79b5b73da53e033af1de09d0956d59eadb6f57e65f6b3c9",
+     "sheet.webp": "0237a158a62894e54c8fe019bdf684e16f05e9b3a4dca22ca7d2058b22d920ca",
+     "ukuran": 418462,
+     "frame": 21,
+     "loop": true
     },
     "periksa_tensi": {
-     "info.json": "dccd0b177272962ab57a6209f4aad8ee4df4c7715d4917cb303a8c686603f67f",
-     "sheet.webp": "90ded6c5742d42de49b8b266353d68cbe25af66127f9d01e96a82f7e8a1139ca",
-     "ukuran": 1166342,
-     "frame": 62,
-     "loop": false
+     "info.json": "a907798bb49c925183f186215f187f248a511b25a0f4dbb905b2ebd07090084c",
+     "sheet.webp": "9dd46a90cadc9bbd89528b0064435d52bdccacbc63e57992ab5d15b554c36e85",
+     "ukuran": 663472,
+     "frame": 36,
+     "loop": true
     },
-    "tunjuk": {
-     "info.json": "c982043042c84fbf56dfd1a5fa47849f47fa875d1d9f61edaeb16506b73181ea",
-     "sheet.webp": "d18e482d04f3e5c9a40798c64c67c3129f6fdb1277531f8d2b0c9fe9deba7293",
-     "ukuran": 852768,
-     "frame": 38,
-     "loop": false
+    "tes_napas": {
+     "info.json": "ebab93e4097fc4c992ded8f49fe3acc6e60d929f9c2e2c1550be0f568c0871c7",
+     "sheet.webp": "07523f7dc3f988f09a4f6a9bc56d5db9846366118f7fc546d75563ff7d29e891",
+     "ukuran": 1233360,
+     "frame": 72,
+     "loop": true
     }
    }
   },

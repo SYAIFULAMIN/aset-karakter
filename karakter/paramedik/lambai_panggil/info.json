@@ -1,9 +1,9 @@
 {
- "fps": 8.0,
- "n": 61,
- "hadap": "kanan",
- "loop": false,
- "w": 306,
+ "fps": 12.0,
+ "n": 21,
+ "hadap": "depan",
+ "loop": true,
+ "w": 404,
  "h": 660,
- "cols": 52
+ "cols": 21
 }
