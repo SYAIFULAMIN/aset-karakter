@@ -78,6 +78,55 @@
     }
    }
   },
+  "operator": {
+   "nama": "Operator",
+   "gaya": "semi-2d",
+   "bawaan": "bicara",
+   "pose": {
+    "bicara": {
+     "info.json": "3de43d5fc44f3390f02a2e8ea908bd1aad7382150421cd0c8005900761255d4b",
+     "sheet.webp": "adfbaf70731fef347b4eefbcce52e7da09c9920cab5b0191ae46f7270b9f46fb",
+     "ukuran": 757126,
+     "frame": 36,
+     "loop": true
+    },
+    "jempol_kabin": {
+     "info.json": "9493517fff1b99d306945230d58d096fa8598029d3181e876064d2423301b695",
+     "sheet.webp": "0c6f59ad5f3c551dbb1affb9c6c5bdc997e3ae80ac1717ccce51b7af1db62d2d",
+     "ukuran": 1335554,
+     "frame": 59,
+     "loop": true
+    },
+    "joystick": {
+     "info.json": "9af74deb3cb2fc68bc687856387a505e8370a38e6ecbd13f60da994b60650870",
+     "sheet.webp": "77df895b440d09283058c19b2235a7d8e0f4b077db3ae17651557e46df9feb43",
+     "ukuran": 880542,
+     "frame": 39,
+     "loop": true
+    },
+    "lambai_kabin": {
+     "info.json": "044702389edbd1d97f541e606ac486f2331764d04f5bcbbd8706708677881170",
+     "sheet.webp": "9640662f515fbb15ea614ad9f0b9a517168bc3924b50e36c3bdd8f97c0027b29",
+     "ukuran": 1785258,
+     "frame": 72,
+     "loop": true
+    },
+    "nyetir": {
+     "info.json": "b4f38e7163c9a166f4509b9057435fda35629015c2ac7f4682336c71e44db767",
+     "sheet.webp": "4b6f91a24351ca9d0ba437ea068bc75e81d073425c1fad358f3bd05637949a22",
+     "ukuran": 1459946,
+     "frame": 67,
+     "loop": true
+    },
+    "nyetir_dekat": {
+     "info.json": "04e5116b3d990fd60bbfb642cd96d7dc2e7c0cc96b628dc4593ce229ac59ce79",
+     "sheet.webp": "6572ca25e359b584a41924d5fa2fb66a0b3d77e820ae4e86c2394244f018bab4",
+     "ukuran": 1058776,
+     "frame": 44,
+     "loop": true
+    }
+   }
+  },
   "paramedik": {
    "nama": "Paramedik",
    "gaya": "realistis-2d",

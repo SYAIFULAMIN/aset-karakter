@@ -1,0 +1,29 @@
+{
+ "nama": "Operator",
+ "tinggi": 540,
+ "geser_kepala": -55,
+ "gambar": {},
+ "bawaan": "bicara",
+ "kabin": {
+  "nyetir": {
+   "jenis": "depan",
+   "model": "dump_truck"
+  },
+  "nyetir_dekat": {
+   "jenis": "depan",
+   "model": "dump_truck"
+  },
+  "joystick": {
+   "jenis": "depan",
+   "model": "excavator"
+  },
+  "lambai_kabin": {
+   "jenis": "depan",
+   "model": "dump_truck"
+  },
+  "jempol_kabin": {
+   "jenis": "depan",
+   "model": "dump_truck"
+  }
+ }
+}
