@@ -1,6 +1,83 @@
 {
  "versi": 1,
  "karakter": {
+  "elektrik": {
+   "nama": "Elektrik",
+   "gaya": "realistis-2d",
+   "bawaan": "diam",
+   "pose": {
+    "bicara": {
+     "info.json": "dedcc4c53ef1c083ef3ac9c2e5cc8fd44871cc9129636a5791758a7359356aa6",
+     "sheet.webp": "d70d8ede84916a9d520394b4dd19d8148be588f6c43ff00cf7343c63a25be570",
+     "ukuran": 615530,
+     "frame": 31,
+     "loop": true
+    },
+    "buka_panel": {
+     "info.json": "60522cddfe24824fc0fd217923d874277d2331e7ad2c0f37c177d779b96aaf98",
+     "sheet.webp": "8b9ec1ce44695f15f6cd3ab2d38791ed5060fbf174415e1cb205fe48ba526428",
+     "ukuran": 805778,
+     "frame": 34,
+     "loop": false
+    },
+    "cek_multimeter": {
+     "info.json": "fa79584504c70d74fef6ec486f3e634e4211406782af08bbd07cb73d92ffe8f2",
+     "sheet.webp": "d6874d852bb8ec75ad5644136379537b1b816d55761066f379813c55521b2b31",
+     "ukuran": 901758,
+     "frame": 37,
+     "loop": true
+    },
+    "diam": {
+     "info.json": "0a6fcd0d994c2795bad124fbe11041c0aaa534606c72e6747720cc775937c1a4",
+     "sheet.webp": "9fec20c509f4f0fb9c1e94b40284b09733a6564afd8cc2622264b090f8e1585d",
+     "ukuran": 1668638,
+     "frame": 71,
+     "loop": true
+    },
+    "jalan_depan": {
+     "info.json": "1cf34c33205ecf4b46cd8a5666ea1d0ba217bb3f4b83077dfc2b09c168a643ab",
+     "sheet.webp": "96d95172ef981843cee2c70293ace519ae8d6f3f88f8ba4988689824b8a00516",
+     "ukuran": 329944,
+     "frame": 18,
+     "loop": true
+    },
+    "jalan_kanan": {
+     "info.json": "09ee0e22e34d99f5675b33478552080c7c28ad6c2b2b58b5fcc891f692cf5313",
+     "sheet.webp": "b218508f40c5bca05e9b178d3e097a88ae44f4761ca20c543c62d90ae33748b0",
+     "ukuran": 237290,
+     "frame": 14,
+     "loop": true
+    },
+    "jalan_kiri": {
+     "info.json": "167360e32531eea544e8ce454e3ef8e5213a61bdcc03a2319e472a824f7932e0",
+     "sheet.webp": "56bef3d890b1fd5fe2b0229612628b3853765150bb6bcd9eea443f9b5caf1fdb",
+     "ukuran": 206868,
+     "frame": 14,
+     "loop": true
+    },
+    "kaget": {
+     "info.json": "361cd765c19eb336f838d6e6cc8089812d220489bc6071733721e1171b401e2c",
+     "sheet.webp": "71caa2a1e1cd9f2536c19e987869144cd2a0672a2543254ba0e8a196e252e681",
+     "ukuran": 685786,
+     "frame": 31,
+     "loop": false
+    },
+    "pasang_tag": {
+     "info.json": "a487cea35cddb845d0e092329404401f41c64a28e0129aa556ab7df9b3d13629",
+     "sheet.webp": "d01ea37b834ce084e7c691d4fa7bf75182c3cb08a5f23981be10b42d2000a705",
+     "ukuran": 1401106,
+     "frame": 58,
+     "loop": false
+    },
+    "tunjuk": {
+     "info.json": "8d321dcdf8673c3ead060fb00f731f9199c81a5d999c42424de94fa5cf9de23b",
+     "sheet.webp": "3e38c4b1ccde7bc5d20fa80a2c62272e6ad6122d5d033ec601f89c1a47c47a97",
+     "ukuran": 502974,
+     "frame": 25,
+     "loop": true
+    }
+   }
+  },
   "paramedik": {
    "nama": "Paramedik",
    "gaya": "realistis-2d",
